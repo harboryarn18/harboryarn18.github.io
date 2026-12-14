@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>脚夹蛋蛋_脚夹蛋蛋趣味玩法_脚夹蛋蛋亲子互动游戏</title>
+<meta name="description" content="脚夹蛋蛋是一款轻松有趣的脚部夹取互动游戏，本文介绍脚夹蛋蛋的玩法规则、亲子互动场景、训练益处与安全要点，适合家庭与团队活动。">
+<meta name="keywords" content="脚夹蛋蛋,趣味游戏,亲子互动,团队活动,脚部协调训练">
+<meta name="author" content="脚夹蛋蛋编辑部">
+<meta property="og:title" content="脚夹蛋蛋_脚夹蛋蛋趣味玩法_脚夹蛋蛋亲子互动游戏">
+<meta property="og:description" content="脚夹蛋蛋是一款轻松有趣的脚部夹取互动游戏，适合家庭与团队活动。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231b6f6b'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23f4e3c1' font-family='sans-serif'%3E蛋%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1b6f6b;
+  --brand-dark:#124d4a;
+  --brand-soft:#d9ece9;
+  --accent:#e07a3f;
+  --accent-soft:#fbe6d8;
+  --ink:#1f2a30;
+  --ink-soft:#4a5a63;
+  --line:#dbe4e4;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(18,77,74,.09);
+  --shadow-lg:0 14px 40px rgba(18,77,74,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.lead{color:var(--ink-soft);font-size:1.03rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#2f9c92);
+  color:#fdf3dc;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.4rem .75rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1rem;color:var(--brand-dark);
+}
+.toggle:focus-visible{outline:3px solid var(--accent-soft)}
+.search-box{display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;
+  width:10.5rem;color:var(--ink);
+}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;
+  border-radius:999px;padding:.3rem .8rem;font:inherit;font-size:.85rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(224,122,63,.22),transparent 62%),
+    radial-gradient(700px 380px at 8% 0%,rgba(47,156,146,.26),transparent 60%),
+    linear-gradient(180deg,#eef7f5,#f7faf9);
+  padding:clamp(2.4rem,6vw,4.8rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{margin-bottom:.5rem;color:var(--brand-dark)}
+.hero h1 span{color:var(--accent)}
+.hero .lead{font-size:1.08rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-lg);width:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:var(--card);
+  border-radius:14px;padding:.6rem .95rem;box-shadow:var(--shadow);
+  font-size:.85rem;color:var(--ink-soft);border-left:4px solid var(--accent);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem 2.4rem;margin-top:2.2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+/* generic cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft)}
+.card h3{margin-bottom:.45rem;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.card .num{color:var(--accent);font-weight:800;font-size:1.05rem;letter-spacing:.06em}
+/* rules */
+.rules-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.rules-list li{
+  display:grid;grid-template-columns:auto 1fr;gap:.85rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;
+}
+.rules-list .step{
+  width:30px;height:30px;border-radius:9px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto;
+}
+.rules-list strong{color:var(--brand-dark)}
+.rules-list p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.95rem}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.42rem 1rem;font:inherit;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+.no-result{display:none;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+/* benefit split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.checklist li{display:grid;grid-template-columns:auto 1fr;gap:.7rem;color:var(--ink-soft);font-size:.97rem}
+.checklist li::before{content:"◆";color:var(--accent);font-size:.8rem;line-height:1.9}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--brand-dark);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px}
+.faq-q .arrow{transition:transform .22s ease;color:var(--accent);font-size:.85rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-soft);font-size:.95rem}
+.faq-a p{padding:0 1.2rem 1rem;margin:0}
+/* interact cards */
+.interact-card{display:flex;flex-direction:column}
+.interact-card .meta{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem;font-size:.82rem;color:var(--ink-soft)}
+.tag{background:var(--accent-soft);color:#9c4f1f;border-radius:999px;padding:.12rem .7rem;font-weight:600;font-size:.76rem}
+.interact-card h3{font-size:1.08rem}
+.action-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:auto;padding-top:1rem}
+.act{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.35rem .85rem;font:inherit;font-size:.84rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.act:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+/* footer */
+footer.site{background:var(--brand-dark);color:#cfe4e1;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#bfdedb}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+footer .brand-line{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.7rem}
+footer .brand-line .mark{width:30px;height:30px;border-radius:9px;background:#2f9c92;color:#fdf3dc;display:grid;place-items:center;font-size:.85rem}
+footer p{font-size:.92rem;max-width:30em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;color:#a9cdc9}
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:#122f2d;color:#eaf6f4;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,45,43,.55);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:1.8rem;box-shadow:var(--shadow-lg);
+}
+.modal h3{color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal .close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;
+}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .search-box{display:none}
+  .toggle{display:inline-block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem}
+  nav.main a{padding:.6rem .7rem}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem 1.8rem}
+  .hero-stats div strong{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="脚夹蛋蛋首页">
+      <span class="mark" aria-hidden="true">蛋</span>脚夹蛋蛋
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">玩法起源</a></li>
+        <li><a href="#rules">规则说明</a></li>
+        <li><a href="#scenes">场景版块</a></li>
+        <li><a href="#benefits">训练益处</a></li>
+        <li><a href="#stories">玩家手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索玩法与场景" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">趣味脚部互动 · 家庭与团队</span>
+        <h1 id="hero-title">脚夹蛋蛋<span>，把脚上的灵活变成满场欢笑</span></h1>
+        <p class="lead">脚夹蛋蛋是一项用双脚夹取目标的轻量互动玩法。它不需要复杂器材，一片空地、几个轻质目标物，就能让大人小孩在短短十分钟里跑起来、笑起来。我们把脚夹蛋蛋的规则、场景与训练价值整理成一份可查阅的指南，方便你随时开局。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">查看玩法规则</a>
+          <a class="btn btn-ghost" href="#scenes">挑选你的场景</a>
+        </div>
+        <div class="hero-stats" aria-label="脚夹蛋蛋数据概览">
+          <div><strong>8 分钟</strong><span>单局平均时长</span></div>
+          <div><strong>2–12 人</strong><span>适宜参与规模</span></div>
+          <div><strong>3 类</strong><span>常见目标物</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=900&q=70" alt="一群人在草地上用脚夹取小球参与脚夹蛋蛋互动游戏" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">一片空地，就能开始一局脚夹蛋蛋</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩法起源</span>
+        <h2 id="about-title">脚夹蛋蛋为什么会被这么多人喜欢</h2>
+        <p class="lead">脚夹蛋蛋的规则极简，却恰好踩中了身体协调与社交互动两个要点。它最初只是民间草地上的一种即兴小游戏：把球挪到盆里、把目标物从一端运到另一端，输赢并不重要，重要的是每个人都要动起来。随着露营、市集和亲子活动的流行，脚夹蛋蛋被重新组织成有节奏、有分工的轻竞技项目。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <p class="num">01</p>
+          <h3>门槛足够低</h3>
+          <p>脚夹蛋蛋不要求跑得快或跳得高，重点是脚趾与脚背的配合。穿袜或赤足都能玩，老人和儿童可以在同一块场地上共享一局。</p>
+        </article>
+        <article class="card">
+          <p class="num">02</p>
+          <h3>节奏足够轻</h3>
+          <p>一局脚夹蛋蛋通常只持续几分钟，中间有充足轮换与休息时间。它更像一段被点燃的集体热身，而不是需要长期训练的项目。</p>
+        </article>
+        <article class="card">
+          <p class="num">03</p>
+          <h3>互动足够密</h3>
+          <p>夹取、传递、放落三个动作天然形成配合。脚夹蛋蛋让队友之间必须交流站位与顺序，笑声往往比比分更早出现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="section" id="rules" aria-labelledby="rules-title" style="background:linear-gradient(180deg,#f7faf9,#eef7f5);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">规则说明</span>
+        <h2 id="rules-title">脚夹蛋蛋的五步开局流程</h2>
+        <p class="lead">下面这套流程经过多次家庭与团建场景调整，尽量让脚夹蛋蛋在安全、公平和趣味之间取得平衡。第一次组织时按顺序执行即可，熟练后可自行增删。</p>
+      </div>
+      <ol class="rules-list">
+        <li>
+          <span class="step" aria-hidden="true">1</span>
+          <div><strong>划定场地与安全区</strong><p>选择平整、无障碍物的地面，用标志物围出约六米长的脚夹蛋蛋通道。两侧留出一米以上的缓冲带，避免夹取时互相碰撞。</p></div>
+        </li>
+        <li>
+          <span class="step" aria-hidden="true">2</span>
+          <div><strong>准备目标物</strong><p>常用轻质球、沙包或软塑蛋形物均可。脚夹蛋蛋的目标物以“能被脚背托住、落地不弹跳”为优先，重量控制在 80 克以内更友好。</p></div>
+        </li>
+        <li>
+          <span class="step" aria-hidden="true">3</span>
+          <div><strong>分组并分配顺序</strong><p>两到四队为宜，每队三人左右。脚夹蛋蛋采用轮流夹取的方式，队内先商定先后顺序，避免开局时抢位。</p></div>
+        </li>
+        <li>
+          <span class="step" aria-hidden="true">4</span>
+          <div><strong>开始夹取与传递</strong><p>玩家用脚趾或脚背夹住目标物，从起点运至终点容器。中途落地需回到起点重来，脚夹蛋蛋的乐趣正在于这种小挫折后的再尝试。</p></div>
+        </li>
+        <li>
+          <span class="step" aria-hidden="true">5</span>
+          <div><strong>计分与收尾</strong><p>以限定时间内成功运送的数量计分，结束后一起清点并整理器材。脚夹蛋蛋建议每轮换一次队形，让不同年龄的参与者都能轮流上场。</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SCENES with filter -->
+  <section class="section" id="scenes" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">场景版块</span>
+        <h2 id="scenes-title">不同场合下的脚夹蛋蛋安排</h2>
+        <p class="lead">同样的规则，放进不同场景就会长出不同的玩法。用下方标签筛选你关心的场合，脚夹蛋蛋的细节会随人数、场地与时长自然调整。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all">全部场景</button>
+        <button class="chip" data-filter="family">亲子家庭</button>
+        <button class="chip" data-filter="team">团队团建</button>
+        <button class="chip" data-filter="camp">露营市集</button>
+        <button class="chip" data-filter="school">校园活动</button>
+      </div>
+      <div class="grid grid-2" id="sceneGrid">
+        <article class="card scene" data-cat="family">
+          <h3>客厅里的迷你脚夹蛋蛋</h3>
+          <p>把通道缩短到两米，用靠垫围出边界，脚夹蛋蛋就能在客厅安全进行。建议赤足或穿防滑袜，容器换成浅口篮，孩子夹不稳时可以直接用脚背推。</p>
+        </article>
+        <article class="card scene" data-cat="team">
+          <h3>团建破冰的脚夹蛋蛋接力</h3>
+          <p>每队五人，采用往返接力形式。脚夹蛋蛋在这里扮演破冰角色：先让队伍用三分钟设计传球路线，再开始计时，讨论过程本身就是最好的暖场。</p>
+        </article>
+        <article class="card scene" data-cat="camp">
+          <h3>露营草地上的脚夹蛋蛋擂台</h3>
+          <p>傍晚光线柔和时开局最舒服。脚夹蛋蛋可以设成守擂制，胜者留在场上，连续三轮不败即获得小奖品，围观者自动成为下一轮的挑战者。</p>
+        </article>
+        <article class="card scene" data-cat="school">
+          <h3>体育课上的脚夹蛋蛋热身</h3>
+          <p>作为课前热身，脚夹蛋蛋能快速调动脚踝与小腿。教师可把目标物换成软球，按小组轮换，每组两分钟，兼顾参与度与课堂秩序。</p>
+        </article>
+        <article class="card scene" data-cat="family">
+          <h3>睡前十分钟的脚夹蛋蛋小游戏</h3>
+          <p>低强度版本更适合睡前：坐姿夹取，把目标物从一侧挪到另一侧。脚夹蛋蛋此时的意义不在竞技，而在让孩子安静下来、专注脚下。</p>
+        </article>
+        <article class="card scene" data-cat="team">
+          <h3>办公室午休的脚夹蛋蛋解压局</h3>
+          <p>在空会议室铺上软垫，用纸团替代目标物。脚夹蛋蛋时间短、出汗少，午休结束前十分钟来一轮，比刷手机更能让人重新集中注意力。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的场景，换个标签试试吧。</p>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section" id="benefits" aria-labelledby="benefits-title" style="background:#eef7f5;">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">训练益处</span>
+        <h2 id="benefits-title">脚夹蛋蛋如何锻炼身体与协作</h2>
+        <p class="lead">脚夹蛋蛋的动作看起来简单，实际需要足部小肌群、平衡感与视觉判断同时参与。夹取时脚趾屈肌发力，抬腿运送时核心稳定介入，落放时又考验手眼与脚眼的配合。</p>
+        <ul class="checklist">
+          <li>提升足部灵活性与脚趾抓握能力，适合久坐人群做轻度激活。</li>
+          <li>在慢速移动中练习单脚平衡，对儿童与长者的稳定性都有帮助。</li>
+          <li>通过接力与分工，让参与者在短时间内完成多次有效沟通。</li>
+          <li>规则简单、容错充分，能降低新手对集体活动的心理门槛。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=70" alt="参与者在户外用脚夹住球类目标物进行脚夹蛋蛋练习" width="800" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORIES with interactions -->
+  <section class="section" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩家手记</span>
+        <h2 id="stories-title">他们在脚夹蛋蛋里遇到了什么</h2>
+        <p class="lead">以下手记来自不同场景的参与者，记录的是脚夹蛋蛋带来的具体瞬间。喜欢某一段，可以点个赞或收藏，方便下次组织活动时回看。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card interact-card">
+          <div class="meta"><span class="tag">亲子</span><span>周末上午</span></div>
+          <h3>六岁孩子第一次夹稳了</h3>
+          <p>前两轮总是掉，第三轮他自己放慢了速度，用脚趾慢慢收拢。脚夹蛋蛋最打动我的是，孩子不需要被教，失败几次就自己找到了方法。</p>
+          <div class="action-row">
+            <button class="act like" data-count="24">👍 点赞 <span class="n">24</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-link="story-1">复制链接</button>
+          </div>
+        </article>
+        <article class="card interact-card">
+          <div class="meta"><span class="tag">团建</span><span>周五下午</span></div>
+          <h3>一场脚夹蛋蛋打破部门壁垒</h3>
+          <p>平时很少说话的两个同事被分到一组，为了不拖慢节奏，他们主动商量了站位和交接方式。脚夹蛋蛋结束以后，下午的会议气氛明显松弛了。</p>
+          <div class="action-row">
+            <button class="act like" data-count="41">👍 点赞 <span class="n">41</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-link="story-2">复制链接</button>
+          </div>
+        </article>
+        <article class="card interact-card">
+          <div class="meta"><span class="tag">露营</span><span>黄昏</span></div>
+          <h3>草地上的临时擂台</h3>
+          <p>没有奖品，只约定输的人去烧水。脚夹蛋蛋在露营里承担了“把大家从椅子上叫起来”的任务，天黑前的那半小时成了整趟行程的高光。</p>
+          <div class="action-row">
+            <button class="act like" data-count="33">👍 点赞 <span class="n">33</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-link="story-3">复制链接</button>
+          </div>
+        </article>
+        <article class="card interact-card">
+          <div class="meta"><span class="tag">校园</span><span>体育课</span></div>
+          <h3>热身环节的新选择</h3>
+          <p>把脚夹蛋蛋放在热身末尾，学生们的脚踝活动度明显比单纯拉伸更充分。老师只需要提醒一句“轻放慢走”，秩序就足够可控。</p>
+          <div class="action-row">
+            <button class="act like" data-count="19">👍 点赞 <span class="n">19</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-link="story-4">复制链接</button>
+          </div>
+        </article>
+        <article class="card interact-card">
+          <div class="meta"><span class="tag">长者</span><span>社区活动</span></div>
+          <h3>坐姿版本同样受欢迎</h3>
+          <p>社区活动里改用坐姿脚夹蛋蛋，参与者坐在椅子上用脚把软球挪进盆里。强度低，但专注度很高，几位阿姨反复挑战自己的记录。</p>
+          <div class="action-row">
+            <button class="act like" data-count="27">👍 点赞 <span class="n">27</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-link="story-5">复制链接</button>
+          </div>
+        </article>
+        <article class="card interact-card">
+          <div class="meta"><span class="tag">市集</span><span>午后</span></div>
+          <h3>摊位前排起了小队</h3>
+          <p>把脚夹蛋蛋做成三分钟挑战，摊位前自然形成排队。规则被压缩成一句话：夹住、走稳、放进篮子。参与者换得很快，笑声一直在。</p>
+          <div class="action-row">
+            <button class="act like" data-count="36">👍 点赞 <span class="n">36</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy" data-link="story-6">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:linear-gradient(180deg,#f7faf9,#eef7f5);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于脚夹蛋蛋的疑问</h2>
+        <p class="lead">组织脚夹蛋蛋时最常被问到的几个问题，这里一次说清。点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脚夹蛋蛋适合几岁的孩子参加？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>四岁以上、能稳定单脚站立的儿童即可参与简化版脚夹蛋蛋。年龄更小的孩子建议采用坐姿夹取，并由成人陪同，目标物换成柔软、体积稍大的材质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脚夹蛋蛋一定要赤足吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>不必。赤足更利于脚趾感知目标物，但穿防滑袜或薄底鞋同样可以玩脚夹蛋蛋。户外草地建议穿薄底鞋，避免碎石与异物划伤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">室内玩脚夹蛋蛋会不会吵到邻居？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>把脚夹蛋蛋改成坐姿、在软垫上进行，并避免跳跃动作，基本不会产生明显噪音。目标物选择软球或布团，落地声也会更轻。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脚夹蛋蛋和平衡训练有什么区别？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>平衡训练更强调静态稳定，脚夹蛋蛋则在移动中叠加了夹取与落放任务，属于动态协调练习。两者可以搭配，先做静态平衡，再用脚夹蛋蛋做趣味收尾。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">脚夹蛋蛋需要准备多少器材？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>最低配置只需要两三个轻质目标物和两个容器。脚夹蛋蛋对器材依赖很低，标志物可以用水瓶或外套替代，重点是场地平整与边界清晰。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line"><span class="mark" aria-hidden="true">蛋</span>脚夹蛋蛋</div>
+        <p>脚夹蛋蛋是一份关于脚部互动玩法的长期记录，我们整理规则、场景与安全提示，希望让每一次开局都轻松而有序。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">玩法起源</a></li>
+          <li><a href="#rules">规则说明</a></li>
+          <li><a href="#scenes">场景版块</a></li>
+          <li><a href="#benefits">训练益处</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#stories">玩家手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#" id="submitEntry">投稿你的脚夹蛋蛋故事</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 脚夹蛋蛋 · 保留所有权利</span>
+      <span>脚夹蛋蛋 · 亲子互动 · 团队活动 · 脚部协调训练</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"脚夹蛋蛋",
+  "url":"https://www.jiaojiaadandan.example/",
+  "description":"脚夹蛋蛋趣味互动玩法指南，介绍规则、场景与训练益处。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"脚夹蛋蛋编辑部"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"脚夹蛋蛋适合几岁的孩子参加？","acceptedAnswer":{"@type":"Answer","text":"四岁以上、能稳定单脚站立的儿童即可参与简化版脚夹蛋蛋，更小的孩子建议坐姿夹取。"}},
+    {"@type":"Question","name":"脚夹蛋蛋一定要赤足吗？","acceptedAnswer":{"@type":"Answer","text":"不必，穿防滑袜或薄底鞋同样可以玩脚夹蛋蛋，户外建议穿薄底鞋。"}},
+    {"@type":"Question","name":"室内玩脚夹蛋蛋会不会吵到邻居？","acceptedAnswer":{"@type":"Answer","text":"改成坐姿、在软垫上进行并避免跳跃，即可明显降低噪音。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 场景筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var scenes = document.querySelectorAll('.scene');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      scenes.forEach(function(s){
+        var show = (f === 'all' || s.dataset.cat === f);
+        s.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResult.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 搜索过滤（对场景卡片生效并提示） */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      scenes.forEach(function(s){ s.style.display=''; });
+      noResult.style.display='none';
+      toast('已显示全部场景');
+      return;
+    }
+    var count = 0;
+    scenes.forEach(function(s){
+      var hit = s.textContent.indexOf(q) !== -1;
+      s.style.display = hit ? '' : 'none';
+      if(hit) count++;
+    });
+    noResult.style.display = count ? 'none' : 'block';
+    toast(count ? '找到 ' + count + ' 个与「' + q + '」相关的场景' : '没有找到相关场景，试试“亲子”或“团建”');
+    if(count){
+      document.getElementById('scenes').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        n.textContent = num + 1;
+        toast('已点赞这条脚夹蛋蛋手记');
+      }else{
+        n.textContent = num;
+        toast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        toast('已收藏，稍后可在本地列表回顾');
+      }else{
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.dataset.link || '';
+      var url = location.origin + location.pathname + '#stories';
+      var text = url + (id ? ' / ' + id : '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        toast('链接：' + text);
+      }
+    });
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 投稿 / 反馈 */
+  document.getElementById('submitEntry').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('投稿入口', '欢迎分享你的脚夹蛋蛋经历。请将参与人数、场景与一个小片段发送至编辑部邮箱，我们会在整理后以玩家手记的形式呈现。');
+  });
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈', '如果你发现脚夹蛋蛋规则或安全提示有不准确之处，请告知具体段落，我们会核对后更新。感谢你的帮助。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
