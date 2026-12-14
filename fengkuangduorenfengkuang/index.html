@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>疯狂多人疯狂派对30_多人派对游戏玩法_疯狂派对30活动资讯</title>
+<meta name="description" content="疯狂多人疯狂派对30官方网站，汇集多人派对游戏玩法解析、疯狂派对30活动资讯、玩家派对体验与组队攻略，打造热闹有趣的多人派对现场。">
+<meta name="keywords" content="疯狂多人疯狂派对30,多人派对游戏,疯狂派对30,派对活动,组队派对">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d3bff;
+  --brand-2:#ff3d8b;
+  --brand-3:#ffb43d;
+  --ink:#1d1b2e;
+  --ink-soft:#4b4a63;
+  --line:#e4e1f5;
+  --bg:#f7f5ff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(70,50,160,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{color:var(--ink-soft)}
+.btn{
+  display:inline-block;padding:.72em 1.6em;border-radius:999px;font-weight:700;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  border:none;cursor:pointer;transition:transform .25s,box-shadow .25s;
+  font-size:.95rem;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(109,59,255,.32)}
+.btn:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+
+/* 顶部导航 */
+header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(109,59,255,.35);
+}
+nav ul{display:flex;gap:1.4rem;list-style:none}
+nav a{font-size:.93rem;font-weight:600;color:var(--ink-soft);padding:.3rem 0;position:relative;transition:color .2s}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));transition:width .25s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand)}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.88rem;width:9rem;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.8rem;cursor:pointer;font-weight:700;
+}
+.menu-toggle{
+  display:none;background:none;border:2px solid var(--line);border-radius:10px;
+  width:42px;height:38px;cursor:pointer;position:relative;
+}
+.menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:50%;transform:translateX(-50%);
+  width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;
+}
+.menu-toggle span{top:50%;margin-top:-1px}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255,61,139,.18), transparent 45%),
+    radial-gradient(circle at 10% 85%, rgba(109,59,255,.2), transparent 50%),
+    linear-gradient(160deg,#fbf9ff,#f1ecff 60%,#ffeef6);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero h1{margin-bottom:1rem}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:36rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3.2;object-fit:cover;width:100%}
+.float-tag{
+  position:absolute;background:#fff;border-radius:14px;padding:.55rem .95rem;
+  font-size:.82rem;font-weight:700;box-shadow:0 12px 26px rgba(70,50,160,.18);
+  display:flex;align-items:center;gap:.45rem;
+}
+.float-tag i{width:8px;height:8px;border-radius:50%;background:var(--brand-2);display:inline-block}
+.ft1{top:-14px;left:-20px;animation:floaty 5s ease-in-out infinite}
+.ft2{bottom:-16px;right:-8px;animation:floaty 6s ease-in-out infinite reverse}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* 区块通用 */
+section{padding:clamp(2.5rem,5vw,4.5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand);background:rgba(109,59,255,.1);padding:.28rem .85rem;
+  border-radius:999px;margin-bottom:.7rem;text-transform:uppercase;
+}
+.sec-head p{margin-top:.7rem}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(109,59,255,.35)}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  font-size:1.25rem;margin-bottom:1rem;
+  background:linear-gradient(135deg,rgba(109,59,255,.14),rgba(255,61,139,.14));
+}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.92rem}
+
+/* 玩法筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.86rem;font-weight:700;
+  cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.play-card{overflow:hidden;padding:0;cursor:default}
+.play-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.play-card:hover img{transform:scale(1.06)}
+.play-body{padding:1.1rem 1.3rem 1.4rem}
+.badge{font-size:.72rem;font-weight:800;color:var(--brand-2);letter-spacing:1px;margin-bottom:.35rem;display:block}
+.play-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.play-body p{font-size:.88rem;margin-bottom:.8rem}
+.meta-row{display:flex;gap:1rem;font-size:.8rem;color:#7a7891;border-top:1px dashed var(--line);padding-top:.7rem}
+.meta-row span{display:inline-flex;align-items:center;gap:.3rem}
+
+/* 数据条 */
+.strip{
+  background:linear-gradient(120deg,#2b1959,#4b23a8 55%,#8e2b7a);color:#fff;
+  border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+}
+.strip h2{color:#fff;margin-bottom:.5rem}
+.strip p{color:rgba(255,255,255,.8)}
+.strip .grid{margin-top:1.8rem}
+.strip .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:16px;padding:1.2rem;text-align:center}
+.strip .stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#ffd76a}
+.strip .stat span{font-size:.82rem;color:rgba(255,255,255,.78)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.8rem}
+.timeline::before{
+  content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand),var(--brand-2));border-radius:2px;
+}
+.tl-item{position:relative;padding-bottom:1.8rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.8rem;top:6px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(109,59,255,.12);
+}
+.tl-item b{color:var(--brand);font-size:.85rem;letter-spacing:1px}
+.tl-item h3{font-size:1.05rem;margin:.25rem 0 .35rem}
+.tl-item p{font-size:.9rem}
+
+/* 文章列表 */
+.article{display:flex;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.article:last-child{border-bottom:none}
+.article .date{
+  flex:0 0 auto;width:64px;text-align:center;background:var(--bg);border-radius:12px;
+  padding:.5rem 0;border:1px solid var(--line);
+}
+.article .date b{display:block;color:var(--brand);font-size:1.15rem;line-height:1.1}
+.article .date span{font-size:.7rem;color:#7a7891}
+.article h3{font-size:1rem;margin-bottom:.25rem}
+.article p{font-size:.86rem}
+.article:hover h3{color:var(--brand)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:3px solid var(--brand-3);outline-offset:-3px}
+.faq-q .plus{transition:transform .3s;color:var(--brand);font-size:1.2rem;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;padding-bottom:1rem}
+
+/* 作者弹窗 / 通用弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(22,16,48,.55);display:none;
+  place-items:center;z-index:120;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:22px;padding:2rem;max-width:420px;width:100%;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative;text-align:center;
+}
+.modal-box img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto 1rem}
+.modal-box h3{margin-bottom:.4rem}
+.modal-box p{font-size:.9rem;margin-bottom:1rem}
+.modal-close{
+  position:absolute;top:12px;right:14px;background:var(--bg);border:none;
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink-soft);
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* 互动按钮条 */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:center;
+  margin-top:1.6rem;
+}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1.5px solid var(--line);
+  background:#fff;border-radius:999px;padding:.5rem 1.1rem;font-size:.86rem;
+  font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.22s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.mini-btn.on{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.mini-btn.on:hover{color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#221a3f;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer{
+  background:#1c1633;color:rgba(255,255,255,.82);padding:3rem 0 1.6rem;margin-top:2rem;
+}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer p{color:rgba(255,255,255,.6);font-size:.86rem}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+footer a{font-size:.86rem;color:rgba(255,255,255,.68);transition:.2s}
+footer a:hover{color:#ffd76a}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;
+  color:rgba(255,255,255,.45);
+}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:none;
+  cursor:pointer;font-size:1.1rem;box-shadow:0 10px 24px rgba(109,59,255,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-4px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:560px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(60,40,120,.12);max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.open{max-height:340px}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 6vw 1rem}
+  nav ul li{border-bottom:1px solid var(--line)}
+  nav ul li:last-child{border-bottom:none}
+  nav a{display:block;padding:.85rem 0;font-size:.98rem}
+  .menu-toggle{display:block}
+  .logo{font-size:.95rem}
+  .search-box input{width:6rem}
+}
+@media (max-width:768px){
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .strip .grid{grid-template-columns:repeat(2,1fr)}
+  .article .date{width:56px}
+}
+@media (max-width:560px){
+  .search-box{display:none}
+  .foot-grid{grid-template-columns:1fr}
+  .float-tag{font-size:.72rem;padding:.4rem .7rem}
+  .ft1{left:-6px}
+  .ft2{right:-4px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="疯狂多人疯狂派对30 首页">
+      <span class="mark">30</span>
+      疯狂多人疯狂派对30
+    </a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#modes">派对玩法</a></li>
+        <li><a href="#scene">现场氛围</a></li>
+        <li><a href="#news">派对资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索玩法 / 资讯" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开或收起导航" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="sec-head" style="margin-bottom:.6rem;display:block">
+          <span class="tag">多人同乐 · 派对现场</span>
+        </span>
+        <h1 id="heroTitle">疯狂多人疯狂派对30，<em>把一群人玩成一场盛事</em></h1>
+        <p class="lead">疯狂多人疯狂派对30是一个以“多人同场、即时互动”为核心的派对文化品牌。我们相信派对的快乐来自人——人越多，笑点越密。这里汇集疯狂派对30的玩法解析、现场氛围记录、组队建议与最新派对资讯，帮你从零开始组一场不冷场的热闹派对。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#modes">查看派对玩法</a>
+          <a class="btn ghost" href="#news">最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>30</b><span>派对主题场次</span></div>
+          <div><b>12+</b><span>多人互动玩法</span></div>
+          <div><b>8</b><span>城市巡回现场</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="疯狂多人疯狂派对30现场，灯光下人群一起互动欢呼" loading="eager" width="900" height="720">
+        <div class="float-tag ft1"><i></i>同场 30 人起</div>
+        <div class="float-tag ft2"><i></i>零门槛加入</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于我们</span>
+        <h2 id="aboutTitle">疯狂派对30，为“人多”而设计的快乐</h2>
+        <p>很多娱乐方式是一个人完成的，而疯狂多人疯狂派对30从立项第一天起，就只做一件事：让一群人同时笑出来。我们把派对拆解成规则简单、反馈即时、彼此牵连的互动环节，让陌生人也能在十分钟内熟络起来。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>规则简单，参与门槛低</h3>
+          <p>疯狂派对30的每个环节都控制在三句话之内讲明白，不需要提前学习，不需要专业装备，到场即玩，让第一次参加的人也能迅速进入状态。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>彼此牵连，不冷场</h3>
+          <p>单人项目容易冷场，多人派对则依靠相互配合与彼此“拆台”制造笑点。疯狂多人派对游戏在设计上强调联动，一个人的动作会影响整组节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✨</div>
+          <h3>现场氛围是第一产品</h3>
+          <p>灯光、音乐、主持节奏与场地动线，都是疯狂派对30的一部分。我们不只卖玩法，更在意每个人站在现场那一刻的真实感受。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section aria-label="派对数据概览" style="padding-top:0">
+    <div class="wrap">
+      <div class="strip">
+        <h2>一场疯狂多人派对，是怎样被组织起来的</h2>
+        <p>从报名分组、场地搭建到现场节奏控制，疯狂派对30有一套经过多场验证的流程。以下数据来自近期巡场记录。</p>
+        <div class="grid g4">
+          <div class="stat"><b>92%</b><span>首次参与者愿意再来</span></div>
+          <div class="stat"><b>45min</b><span>陌生人破冰平均用时</span></div>
+          <div class="stat"><b>12</b><span>可组合互动玩法</span></div>
+          <div class="stat"><b>30</b><span>单场建议人数下限</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩法 + 筛选 -->
+  <section id="modes" aria-labelledby="modesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">派对玩法</span>
+        <h2 id="modesTitle">疯狂多人的12种打开方式</h2>
+        <p>点击标签筛选你感兴趣的派对类型。每个玩法都可以单独成局，也可以组合成一场连续两小时的疯狂派对30主题场。</p>
+      </div>
+      <div class="filters" role="group" aria-label="玩法分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="team" type="button">团队协作</button>
+        <button class="chip" data-filter="quick" type="button">快速破冰</button>
+        <button class="chip" data-filter="stage" type="button">舞台对抗</button>
+        <button class="chip" data-filter="calm" type="button">轻社交</button>
+      </div>
+
+      <div class="grid g3" id="playGrid">
+        <article class="card play-card" data-cat="quick">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="疯狂派对30破冰环节，一群人围坐互相自我介绍" loading="lazy" width="700" height="440">
+          <div class="play-body">
+            <span class="badge">快速破冰</span>
+            <h3>三十秒名字接力</h3>
+            <p>用节奏游戏强迫彼此记住名字，是疯狂多人派对最经典的暖场。三轮之内，全场基本完成第一轮认识。</p>
+            <div class="meta-row"><span>建议 30 人</span><span>时长 10 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card play-card" data-cat="team">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=70" alt="疯狂多人派对30团队协作环节，队员手拉手完成挑战" loading="lazy" width="700" height="440">
+          <div class="play-body">
+            <span class="badge">团队协作</span>
+            <h3>人链过河</h3>
+            <p>全组手拉手不松开，靠身体移动把道具送到终点。疯狂派对30里最容易出现夸张动作与集体欢呼的项目。</p>
+            <div class="meta-row"><span>6 人一组</span><span>时长 15 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card play-card" data-cat="stage">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="疯狂派对30舞台对抗，两队玩家在灯光下比拼" loading="lazy" width="700" height="440">
+          <div class="play-body">
+            <span class="badge">舞台对抗</span>
+            <h3>双队节奏对战</h3>
+            <p>两队轮流上台完成节拍动作，台下队员同步跟做。疯狂派对30的舞台对抗环节，通常把现场气氛推到最高点。</p>
+            <div class="meta-row"><span>10 人一队</span><span>时长 20 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card play-card" data-cat="calm">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="疯狂派对30轻社交环节，参与者围桌交谈" loading="lazy" width="700" height="440">
+          <div class="play-body">
+            <span class="badge">轻社交</span>
+            <h3>问题卡轮转</h3>
+            <p>抽卡回答，问题从轻松到走心分层。适合疯狂多人派对中段休息，让参与者在热闹之后重新建立对话。</p>
+            <div class="meta-row"><span>4 人一桌</span><span>时长 25 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card play-card" data-cat="quick">
+          <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=700&q=70" alt="疯狂派对30音乐反应游戏，参与者随音乐变化动作" loading="lazy" width="700" height="440">
+          <div class="play-body">
+            <span class="badge">快速破冰</span>
+            <h3>音乐定格反应</h3>
+            <p>音乐一停必须保持当前姿势，动了就出局。疯狂派对30在现场常配合大屏幕倒计时，让每次停顿都充满悬念。</p>
+            <div class="meta-row"><span>不限人数</span><span>时长 12 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card play-card" data-cat="team">
+          <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=700&q=70" alt="疯狂派对30团队传声环节，队员排队传递信息" loading="lazy" width="700" height="440">
+          <div class="play-body">
+            <span class="badge">团队协作</span>
+            <h3>无声传声筒</h3>
+            <p>只能用动作传递信息，最后一人说出答案。疯狂多人派对游戏中笑点最密集的项目之一，误差越大越好笑。</p>
+            <div class="meta-row"><span>8 人一队</span><span>时长 15 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="filterHint" style="margin-top:1.2rem;font-size:.88rem;color:#7a7891" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 现场氛围 -->
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">现场氛围</span>
+        <h2 id="sceneTitle">疯狂派对30的现场，和你想象的不太一样</h2>
+        <p>我们并不追求大型演唱会的距离感，也不想做成安静的分享会。疯狂多人疯狂派对30的现场，是一种介于两者之间的状态：热闹、松弛、随时能被拉进某个队伍。</p>
+      </div>
+      <div class="grid g2" style="align-items:center">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="疯狂多人派对30现场舞台灯光与观众区域全景" loading="lazy" width="900" height="600" style="border-radius:22px;box-shadow:var(--shadow)">
+        <div>
+          <h3 style="margin-bottom:.8rem">从进门那一刻开始</h3>
+          <p style="margin-bottom:1rem">入场时你会收到一枚颜色手环，颜色决定你第一轮加入哪支队伍。疯狂派对30有意保留了这种随机性——你和谁成为队友，从门口就已经决定。</p>
+          <h3 style="margin-bottom:.8rem">节奏被精确设计</h3>
+          <p style="margin-bottom:1rem">前二十分钟是低压力破冰，中间四十分钟是连续的团队对抗，最后留出自由交流时间。疯狂多人派对游戏的密度设置，让疲惫和兴奋交替出现，不会一开始就耗尽体力。</p>
+          <h3 style="margin-bottom:.8rem">离场也有仪式感</h3>
+          <p>结束前，主持人会请每个人在出口留言墙写一句话。疯狂派对30留下的是参与者自己的语言，而不是统一模板的纪念品。</p>
+          <div class="interact" style="justify-content:flex-start;margin-top:1.4rem">
+            <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">👍 喜欢 <span id="likeCount">1284</span></button>
+            <button class="mini-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏派对</button>
+            <button class="mini-btn" id="copyBtn" type="button">🔗 复制链接</button>
+            <button class="mini-btn" id="authorBtn" type="button">👤 作者信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">派对资讯</span>
+        <h2 id="newsTitle">疯狂派对30近期动态与观察</h2>
+        <p>围绕疯狂多人派对游戏的活动记录、玩家观察与组织经验，持续更新。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <article class="article">
+            <div class="date"><b>12/03</b><span>2026</span></div>
+            <div>
+              <h3><a href="#news">冬季巡场启动，三十人局成为主力场次</a></h3>
+              <p>疯狂派对30冬季巡场新增三座城市，主推三十人规模的中型场次，报名后由系统随机分组，减少熟人抱团。</p>
+            </div>
+          </article>
+          <article class="article">
+            <div class="date"><b>11/21</b><span>2026</span></div>
+            <div>
+              <h3><a href="#news">疯狂多人派对游戏的破冰效率观察</a></h3>
+              <p>近期现场记录显示，加入音乐反应类玩法后，陌生人之间的首次主动对话时间平均提前了约七分钟。</p>
+            </div>
+          </article>
+          <article class="article">
+            <div class="date"><b>11/09</b><span>2026</span></div>
+            <div>
+              <h3><a href="#news">主持节奏为什么比玩法更重要</a></h3>
+              <p>同一套疯狂派对30玩法，在不同主持节奏下现场反馈差异明显。我们整理了一份现场主持节奏参考。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <article class="article">
+            <div class="date"><b>10/28</b><span>2026</span></div>
+            <div>
+              <h3><a href="#news">轻社交环节改版，问题卡增加分层设计</a></h3>
+              <p>新版问题卡分为轻松、进阶、走心三层，参与者可自行选择深度，避免有人被迫回答不适配的问题。</p>
+            </div>
+          </article>
+          <article class="article">
+            <div class="date"><b>10/16</b><span>2026</span></div>
+            <div>
+              <h3><a href="#news">双队节奏对战的现场调音经验</a></h3>
+              <p>舞台对抗环节对低频要求较高，疯狂派对30技术组调整了现场音箱摆位，减少相邻区域互相干扰。</p>
+            </div>
+          </article>
+          <article class="article">
+            <div class="date"><b>09/30</b><span>2026</span></div>
+            <div>
+              <h3><a href="#news">关于疯狂多人派对组队的三点建议</a></h3>
+              <p>组队时不宜过度考虑熟悉度，混合编组更容易产生自然互动。这是疯狂派对30多场复盘得出的一致结论。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section aria-labelledby="tlTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">品牌历程</span>
+        <h2 id="tlTitle">疯狂派对30如何长成今天的样子</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <b>2024 · 起点</b>
+          <h3>第一场三十人实验局</h3>
+          <p>在一间改造仓库里，三十位互不相识的人完成了第一场疯狂多人派对。规则粗糙，但笑声密度超出了所有人的预期。</p>
+        </div>
+        <div class="tl-item">
+          <b>2025 · 成型</b>
+          <h3>玩法库扩充到十二项</h3>
+          <p>疯狂派对30逐步沉淀出破冰、协作、对抗、轻社交四类玩法，并形成可复用的现场节奏模板。</p>
+        </div>
+        <div class="tl-item">
+          <b>2026 · 巡场</b>
+          <h3>八城巡回，场次破三十</h3>
+          <p>疯狂多人疯狂派对30本年度完成八座城市巡场，主题场次累计突破三十场，参与者以二十至三十五岁人群为主。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">参加疯狂派对30前，你可能想知道</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个人来会不会很尴尬？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。疯狂派对30的现场分组是随机的，单人报名的比例长期超过一半。破冰环节本身就是为互不相识的人设计的，主持也会特别照顾单独到场的参与者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">体力要求高吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>整体属于中等强度。疯狂多人派对游戏以走动、配合、反应类动作为主，不涉及高强度奔跑。每场中段都安排了轻社交休息时间，可以自行调整参与节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要提前准备什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>穿便于活动的衣服和防滑鞋即可，现场提供手环、道具与饮用水。疯狂派对30不建议佩戴易掉落的饰品，以免在协作环节中遗失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以带朋友一起组队吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但疯狂派对30会在分组时尽量打散熟人。经验表明，混合编组产生的互动质量更高，熟人在自由交流环节再聚会更合适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">现场有拍摄吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会有官方记录拍摄，但仅在佩戴可识别标识的参与者中取景。若不愿出镜，可在入场时领取不拍摄手环，工作人员会主动避开。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>疯狂多人疯狂派对30</h3>
+        <p>一群人的快乐，需要被认真设计。疯狂派对30专注多人同场互动，持续打磨派对玩法与现场体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#modes">派对玩法</a></li>
+          <li><a href="#scene">现场氛围</a></li>
+          <li><a href="#news">派对资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#modes">疯狂多人派对游戏</a></li>
+          <li><a href="#modes">快速破冰玩法</a></li>
+          <li><a href="#modes">团队协作对抗</a></li>
+          <li><a href="#faq">参与须知</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#news">查看近期场次</a></li>
+          <li><a href="#faq">了解规则</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 疯狂多人疯狂派对30 品牌官方网站</span>
+      <span>疯狂派对30 · 让三十个人一起笑出声</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorName">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="疯狂派对30现场主持与内容作者头像" width="96" height="96">
+    <h3 id="authorName">林一晗</h3>
+    <p>疯狂派对30现场主持与内容作者，参与超过三十场疯狂多人派对游戏的节奏设计与复盘记录，负责玩法打磨与现场氛围研究。</p>
+    <button class="btn" id="authorOk" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(menuToggle && siteNav){
+    menuToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    siteNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        siteNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 玩法筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var playCards = document.querySelectorAll('#playGrid .play-card');
+  var filterHint = document.getElementById('filterHint');
+  function applyFilter(cat, label){
+    var count = 0;
+    playCards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    if(filterHint) filterHint.textContent = '当前显示 ' + count + ' 个玩法' + (cat === 'all' ? '，覆盖全部派对类型。' : '，分类：' + label + '。');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'), chip.textContent.trim());
+    });
+  });
+
+  /* 搜索：前端过滤玩法与资讯 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    if(!searchInput) return;
+    var q = searchInput.value.trim();
+    if(!q){
+      toast('请输入玩法或资讯关键词');
+      return;
+    }
+    var hit = 0;
+    playCards.forEach(function(card){
+      var txt = card.textContent;
+      var match = txt.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    document.querySelectorAll('.article').forEach(function(art){
+      var match = art.textContent.indexOf(q) > -1;
+      art.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    if(filterHint) filterHint.textContent = '搜索“' + q + '”找到 ' + hit + ' 条相关内容。清空搜索框后点击搜索可恢复全部展示。';
+    if(hit === 0){
+      toast('未找到相关内容，换一个关键词试试');
+      playCards.forEach(function(c){ c.style.display = ''; });
+      document.querySelectorAll('.article').forEach(function(a){ a.style.display = ''; });
+      if(filterHint) filterHint.textContent = '';
+    } else {
+      toast('已筛选出 ' + hit + ' 条内容');
+    }
+    var target = document.getElementById('modes');
+    if(target && hit > 0) target.scrollIntoView({behavior:'smooth'});
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim() === ''){ applyFilter('all','全部'); }
+    });
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn && likeCount){
+    var liked = false;
+    var base = parseInt(likeCount.textContent, 10) || 0;
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeCount.textContent = liked ? base + 1 : base;
+      likeBtn.classList.toggle('on', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，谢谢你的喜欢' : '已取消点赞');
+    });
+  }
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    var faved = false;
+    favBtn.addEventListener('click', function(){
+      faved = !faved;
+      favBtn.classList.toggle('on', faved);
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏派对';
+      toast(faved ? '已收藏到你的派对清单' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        toast('链接已复制，去分享给朋友吧');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制，去分享给朋友吧');
+        }).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+
+  /* 作者弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorBtn = document.getElementById('authorBtn');
+  var modalClose = document.getElementById('modalClose');
+  var authorOk = document.getElementById('authorOk');
+  function closeModal(){
+    if(authorModal) authorModal.classList.remove('show');
+  }
+  if(authorBtn && authorModal){
+    authorBtn.addEventListener('click', function(){
+      authorModal.classList.add('show');
+    });
+  }
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(authorOk) authorOk.addEventListener('click', closeModal);
+  if(authorModal){
+    authorModal.addEventListener('click', function(e){
+      if(e.target === authorModal) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+      panel.style.maxHeight = !isOpen ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480) backTop.classList.add('show');
+      else backTop.classList.remove('show');
+    }, {passive:true});
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 初始筛选提示 */
+  applyFilter('all','全部');
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "疯狂多人疯狂派对30",
+  "alternateName": "疯狂派对30",
+  "description": "以多人同场互动为核心的派对文化品牌，提供疯狂派对30玩法解析、现场氛围记录与组队建议。",
+  "url": "https://example.com",
+  "foundingDate": "2024",
+  "areaServed": "中国",
+  "knowsAbout": ["多人派对游戏", "疯狂派对30", "派对活动", "组队派对"],
+  "employee": {
+    "@type": "Person",
+    "name": "林一晗",
+    "jobTitle": "现场主持与内容作者"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "疯狂多人疯狂派对30",
+  "url": "https://example.com",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "一个人来会不会很尴尬？",
+      "acceptedAnswer": {"@type":"Answer","text":"不会。疯狂派对30现场分组随机，单人报名比例长期超过一半，破冰环节本身就是为互不相识的人设计。"}
+    },
+    {
+      "@type": "Question",
+      "name": "体力要求高吗？",
+      "acceptedAnswer": {"@type":"Answer","text":"整体属于中等强度，以走动、配合、反应类动作为主，中段安排轻社交休息时间。"}
+    },
+    {
+      "@type": "Question",
+      "name": "可以带朋友一起组队吗？",
+      "acceptedAnswer": {"@type":"Answer","text":"可以，但疯狂派对30会在分组时尽量打散熟人，混合编组互动质量更高。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
