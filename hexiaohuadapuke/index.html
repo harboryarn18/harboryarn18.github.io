@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>和校花打扑克_校园扑克牌局趣味玩法_同桌打扑克欢乐时光</title>
+<meta name="description" content="和校花打扑克，是一份校园扑克牌局的趣味玩法指南，收录同桌打扑克的欢乐时光、牌局规则解析、校园扑克礼仪与同学们的真实心得分享。">
+<meta name="keywords" content="和校花打扑克,校园扑克牌局,同桌打扑克,牌局趣味玩法">
+<meta name="author" content="校园牌局俱乐部">
+<link rel="canonical" href="https://example.com/hexiaohuadapuke">
+<meta property="og:title" content="和校花打扑克_校园扑克牌局趣味玩法_同桌打扑克欢乐时光">
+<meta property="og:description" content="和校花打扑克，一份校园扑克牌局的趣味玩法指南与同学心得。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-dark:#1e3f9e;
+  --brand-light:#eaf0ff;
+  --accent:#e8693a;
+  --accent-soft:#fff1ea;
+  --ink:#1c2440;
+  --ink-soft:#4a5679;
+  --line:#dfe4f1;
+  --bg:#f7f9fe;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(47,91,211,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.3;color:var(--ink);}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);margin:.2em 0 .4em;}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem);margin:0 0 .6em;}
+h3{font-size:1.08rem;margin:0 0 .4em;}
+p{margin:0 0 1em;}
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+section:nth-child(even){background:#fff;}
+
+/* 顶部导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-weight:800;font-size:1.2rem;color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto;}
+.nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.nav ul a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;outline:none;}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;}
+.burger:focus-visible{outline:2px solid var(--brand);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 12% -10%, #dbe6ff 0%, transparent 60%),
+    radial-gradient(800px 360px at 95% 0%, #ffe3d6 0%, transparent 55%),
+    var(--bg);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.kicker{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-weight:700;font-size:.82rem;letter-spacing:.08em;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;}
+.lead{font-size:1.06rem;color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;}
+.btn{display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,211,.28);}
+.btn-primary:hover{background:var(--brand-dark);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,105,58,.28);}
+.btn-accent:hover{background:#d1582b;}
+.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line);}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;}
+.hero-card .cap{padding:.9rem 1.1rem;font-size:.9rem;color:var(--ink-soft);}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;text-align:center;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* 通用网格与卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d3f5;}
+.card h3{color:var(--brand-dark);}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem;}
+.card .tag{display:inline-block;background:var(--accent-soft);color:#b8451c;font-size:.76rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;}
+.sec-head{max-width:46em;margin-bottom:2rem;}
+.sec-head p{color:var(--ink-soft);}
+
+/* 筛选 + 文章 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;transition:.15s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-row input{flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);}
+.search-row input:focus-visible{outline:2px solid var(--brand);outline-offset:1px;}
+.article-card{display:flex;flex-direction:column;gap:.6rem;}
+.article-card .meta{font-size:.8rem;color:#7a86a6;display:flex;gap:.8rem;}
+.article-card[hidden]{display:none;}
+.empty{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* 互动文章行 */
+.post{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:1.2rem 1.3rem;margin-bottom:1rem;}
+.post h3{margin-bottom:.35rem;}
+.post p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.8rem;}
+.post-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.act{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.35rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.15s;}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act:focus-visible{outline:2px solid var(--brand);}
+.act.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.act.like.on{background:var(--accent-soft);border-color:var(--accent);color:#b8451c;}
+.comment-box{margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.92rem;color:var(--ink-soft);display:none;}
+.comment-box.open{display:block;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .2s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* 图片内容带 */
+.media-band{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;}
+.media-band img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:16/11;object-fit:cover;}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.96rem;}
+.checklist li::before{content:"♠";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;}
+
+/* 评论 / 作者 */
+.author-row{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;margin-top:1.4rem;}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));flex:0 0 auto;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.1rem;}
+.author-row .info{flex:1;min-width:0;}
+.author-row .info b{display:block;font-size:.98rem;}
+.author-row .info span{font-size:.86rem;color:var(--ink-soft);}
+
+/* 表单 */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.form-grid .full{grid-column:1/-1;}
+label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.35rem;color:var(--ink);}
+input[type=text],input[type=email],textarea,select{width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);}
+textarea{min-height:120px;resize:vertical;}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--brand);outline-offset:1px;}
+.form-note{font-size:.85rem;color:var(--ink-soft);margin-top:.6rem;}
+
+/* Footer */
+footer.site{background:#141b30;color:#c3cbe2;padding:3rem 0 1.6rem;}
+footer.site h3{color:#fff;font-size:1.05rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site a{color:#c3cbe2;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.92rem;}
+footer.site li{margin-bottom:.5rem;}
+.copy{border-top:1px solid #2a3350;margin-top:2.4rem;padding-top:1.2rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8e99b8;}
+
+/* Toast / 回到顶部 */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;place-items:center;box-shadow:0 8px 22px rgba(47,91,211,.4);z-index:70;}
+#toTop.show{display:grid;}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Modal */
+.modal{position:fixed;inset:0;background:rgba(16,22,40,.55);display:none;place-items:center;padding:1.2rem;z-index:90;}
+.modal.show{display:grid;}
+.modal-card{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.3);}
+.modal-card h3{margin-bottom:.6rem;color:var(--brand-dark);}
+.modal-card p{font-size:.94rem;color:var(--ink-soft);}
+.modal-close{position:absolute;right:.8rem;top:.6rem;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);}
+.modal-close:focus-visible{outline:2px solid var(--brand);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .media-band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;}
+  .nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 16px 24px rgba(28,36,64,.08);}
+  .nav ul.open{display:flex;}
+  .nav ul li{width:100%;}
+  .nav ul a{display:block;padding:.85rem 6vw;border-bottom:0;}
+  .grid-3,.grid-2,.form-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"和校花打扑克",
+  "alternateName":"校园扑克牌局俱乐部",
+  "url":"https://example.com/hexiaohuadapuke",
+  "description":"校园扑克牌局的趣味玩法指南，收录和校花打扑克、同桌打扑克的规则解析、礼仪与同学心得。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"校园牌局俱乐部",
+    "foundingDate":"2021-09-01",
+    "areaServed":"校园与城市",
+    "slogan":"把一局牌打成一段好时光"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/hexiaohuadapuke?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="和校花打扑克首页"><span class="mark" aria-hidden="true"></span>和校花打扑克</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navmenu" aria-label="展开导航菜单">☰</button>
+    <ul id="navmenu">
+      <li><a href="#intro">牌局入门</a></li>
+      <li><a href="#plays">趣味玩法</a></li>
+      <li><a href="#etiquette">桌上礼仪</a></li>
+      <li><a href="#notes">同学手记</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入牌桌</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">校园扑克 · 欢乐牌局</span>
+        <h1 id="hero-title">和校花打扑克，把一局牌打成一段好时光</h1>
+        <p class="lead">在这里，和校花打扑克不是一句玩笑，而是一份认真整理的校园扑克指南：从同桌打扑克的基本规则，到牌桌上的默契、分寸与笑声，我们把每一次落座都当作一次轻松的相遇。</p>
+        <p class="lead">无论你是第一次被拉上牌桌的新手，还是已经能熟练收牌的老手，都能在下面找到适合自己的玩法和节奏，让和校花打扑克这件事变得自然、体面又有趣。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plays">看看有哪些玩法</a>
+          <a class="btn btn-ghost" href="#notes">读读同学手记</a>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1529480780361-c8cb81eb5735?auto=format&fit=crop&w=900&q=70" alt="同学们围坐在木桌旁打扑克，桌上散落着纸牌与饮品" loading="lazy" width="900" height="675">
+        <figcaption class="cap">午后自习室旁的小桌，四个人一副牌，和校花打扑克从洗牌那刻开始。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats" aria-label="牌局俱乐部数据">
+        <div class="stat"><b>1280+</b><span>累计牌局场次</span></div>
+        <div class="stat"><b>36</b><span>整理出的趣味玩法</span></div>
+        <div class="stat"><b>9</b><span>校园合作社团</span></div>
+        <div class="stat"><b>4.9</b><span>同学满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入门介绍 -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="intro-title">牌局入门：和校花打扑克前，先弄懂这几件事</h2>
+        <p>很多同学第一次听到“和校花打扑克”，脑子里浮现的是紧张和拘谨。其实校园里的扑克局讲究的是气氛与节奏，规则清楚、输赢看淡，牌桌就会变得像一场小小的聚会。下面三个板块，是每次开局前最值得花五分钟了解的内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">基础规则</span>
+          <h3>先约定牌型与计分</h3>
+          <p>和校花打扑克最常见的是四人两两组队的合作牌型。开局前用一句话确认：谁和谁一队、每局如何计分、连输几局换座位。规则越简单，牌局越顺畅，也越不容易因为误解而冷场。</p>
+          <p>建议把计分方式写在便签上压在桌角，两队都能看到，省去中途反复确认的麻烦。</p>
+        </article>
+        <article class="card">
+          <span class="tag">座位与顺序</span>
+          <h3>同桌打扑克的落座讲究</h3>
+          <p>同桌打扑克时，座次会直接影响交流的舒适度。通常让不太熟悉的两位同学斜对而坐，中间隔着搭档，既能互相观察牌风，又不会因为距离太近而尴尬。洗牌与发牌按顺时针轮换，让每个人都有参与感。</p>
+          <p>靠窗的位置光线好，适合看牌；靠门的位置方便进出，适合中途要接水的同学。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏控制</span>
+          <h3>一局牌的时间感</h3>
+          <p>校园牌局多在课间或晚饭后，一局控制在八到十二分钟比较合适。太短没有味道，太长会让赶时间的同学分心。发牌、思考、出牌三个环节都保持轻快，和校花打扑克才不会变成一场耐力测试。</p>
+          <p>约定好每局结束可以短暂总结一句，把有趣的判断讲出来，牌局的经验就积累起来了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 趣味玩法（筛选 + 搜索） -->
+  <section id="plays" aria-labelledby="plays-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="plays-title">趣味玩法：和校花打扑克的六种打开方式</h2>
+        <p>同样是四个人、一副牌，换一种玩法就换一种心情。下面这些玩法都经过同学多次实测，适合校园场景，节奏轻、上手快。点击标签可以筛选，也可以在搜索框里输入关键词，快速找到你今晚想试的那一种。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="playSearch" style="position:absolute;left:-9999px;">搜索玩法</label>
+        <input type="text" id="playSearch" placeholder="搜索玩法，例如：合作、快节奏、新手" autocomplete="off">
+        <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="玩法标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="合作" type="button">合作</button>
+        <button class="chip" data-filter="快节奏" type="button">快节奏</button>
+        <button class="chip" data-filter="新手" type="button">新手友好</button>
+        <button class="chip" data-filter="心理" type="button">心理博弈</button>
+      </div>
+
+      <div class="grid-3" id="playGrid">
+        <article class="card article-card" data-tags="合作 新手">
+          <span class="tag">合作</span>
+          <h3>双人搭档积分赛</h3>
+          <p>对家为搭档，共享得分。出牌前可以用眼神和小手势沟通，但不能说出牌名。这个玩法最能体现和校花打扑克的默契感，也最适合刚认识不久的同学破冰。</p>
+          <div class="meta"><span>时长 10 分钟</span><span>难度 ★★</span></div>
+        </article>
+        <article class="card article-card" data-tags="快节奏">
+          <span class="tag">快节奏</span>
+          <h3>三分钟闪电局</h3>
+          <p>每局限时三分钟，时间一到按当前牌面结算。适合课间十分钟，节奏紧凑，输赢都不往心里去。同桌打扑克用这个玩法，几乎不会冷场。</p>
+          <div class="meta"><span>时长 3 分钟</span><span>难度 ★</span></div>
+        </article>
+        <article class="card article-card" data-tags="新手">
+          <span class="tag">新手友好</span>
+          <h3>明牌教学局</h3>
+          <p>前两轮把部分手牌摊开，让新手看清出牌逻辑，第三轮开始正常隐藏。第一次和校花打扑克的同学用这个玩法，能在半小时内掌握基本判断。</p>
+          <div class="meta"><span>时长 15 分钟</span><span>难度 ★</span></div>
+        </article>
+        <article class="card article-card" data-tags="心理 合作">
+          <span class="tag">心理博弈</span>
+          <h3>搭档猜牌局</h3>
+          <p>每轮结束，搭档要猜出对方手里剩余的花色数量，猜对加分。这个玩法让牌桌多了交流，也让和校花打扑克的过程更像一场小型推理游戏。</p>
+          <div class="meta"><span>时长 12 分钟</span><span>难度 ★★★</span></div>
+        </article>
+        <article class="card article-card" data-tags="合作 快节奏">
+          <span class="tag">合作</span>
+          <h3>接龙配合赛</h3>
+          <p>队友之间轮流出牌接龙，中断即换对方出牌。需要提前约定好接力信号，避免抢牌的误会，是同桌打扑克里最考验配合度的一种。</p>
+          <div class="meta"><span>时长 8 分钟</span><span>难度 ★★★</span></div>
+        </article>
+        <article class="card article-card" data-tags="新手 心理">
+          <span class="tag">心理博弈</span>
+          <h3>微笑定输赢</h3>
+          <p>胜负之外，每局结束由大家投票选出“最淡定的人”加分。适合想练习表情管理的同学，也让和校花打扑克的每一局都带着轻松的笑点。</p>
+          <div class="meta"><span>时长 10 分钟</span><span>难度 ★★</span></div>
+        </article>
+      </div>
+      <p class="empty" id="noResult" hidden>没有找到匹配的玩法，试试换个关键词，或者点“全部”看看所有玩法。</p>
+    </div>
+  </section>
+
+  <!-- 礼仪 -->
+  <section id="etiquette" aria-labelledby="etiquette-title">
+    <div class="wrap">
+      <div class="media-band">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&w=900&q=70" alt="打到一半的扑克牌局，几双手正准备出牌" loading="lazy" width="900" height="618">
+        </figure>
+        <div>
+          <h2 id="etiquette-title">桌上礼仪：让和校花打扑克舒服的五条共识</h2>
+          <p>牌桌是小小的公共空间，舒服与否往往取决于细节。下面这些共识来自多次校园牌局的复盘，写下来之后，大家反而更放得开。</p>
+          <ul class="checklist">
+            <li><strong>不催牌：</strong>出牌慢的人可能正在算牌，给三秒的思考时间，比催促更能维持气氛。</li>
+            <li><strong>不越位看牌：</strong>和校花打扑克时，别探头去看邻座手牌，尊重每个人的信息边界。</li>
+            <li><strong>输赢不上脸：</strong>一局结束就翻篇，把注意力放在下一轮配合上，而不是刚才那张出错。</li>
+            <li><strong>约定不翻旧牌：</strong>已经打出的牌按顺序放好，谁都不去翻动，避免事后争执。</li>
+            <li><strong>收牌一起收：</strong>散局时大家一起理牌、归位椅子，同桌打扑克的体面就落在这些小事上。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 同学手记（互动：点赞、收藏、评论） -->
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="notes-title">同学手记：我们在牌桌上记住的那些瞬间</h2>
+        <p>以下是俱乐部同学写下的牌桌手记，内容围绕和校花打扑克、同桌打扑克的真实感受展开。可以点赞、收藏，也可以展开看看别人留下的评论。</p>
+      </div>
+
+      <article class="post">
+        <h3>第一次被叫上牌桌，我连花色都没分清</h3>
+        <p>那天下着小雨，自习室提前清场。同桌把牌往桌上一放，说“来一局”。我手心全是汗，连出牌顺序都要问。对面那位学姐一直耐心等我，还悄悄提醒我搭档的暗号。那一局我们输了，但我记住了和校花打扑克并不需要多厉害，肯坐下来就已经赢了。</p>
+        <div class="post-actions">
+          <button class="act like" type="button" data-count="126"><span aria-hidden="true">♥</span> 喜欢 <b>126</b></button>
+          <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+          <button class="act cmt" type="button" aria-expanded="false">评论 · 3</button>
+          <button class="act share" type="button">分享</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+        <div class="comment-box">
+          <p><strong>林同学：</strong>同款经历，第一次打牌最怕拖后腿，其实大家都在等。</p>
+          <p><strong>周同学：</strong>“肯坐下来就已经赢了”这句我抄在便签上了。</p>
+          <p><strong>小牌友：</strong>雨天牌局真的很容易记住。</p>
+        </div>
+      </article>
+
+      <article class="post">
+        <h3>搭档的一个眼神，比我算十张牌都管用</h3>
+        <p>合作局里我和室友一队，对面是一位公认牌风很稳的校花。前三轮我们一直被压着，第四轮我犹豫要不要接，室友轻轻敲了两下桌面。我立刻明白那是让我留手。最后翻盘。和校花打扑克最迷人的地方不是赢，而是有人和你想到了一起，还不用开口。</p>
+        <div class="post-actions">
+          <button class="act like" type="button" data-count="204"><span aria-hidden="true">♥</span> 喜欢 <b>204</b></button>
+          <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+          <button class="act cmt" type="button" aria-expanded="false">评论 · 2</button>
+          <button class="act share" type="button">分享</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+        <div class="comment-box">
+          <p><strong>阿哲：</strong>敲桌面这个暗号我们也用，真的有效。</p>
+          <p><strong>程同学：</strong>默契是练出来的，多打几局就有了。</p>
+        </div>
+      </article>
+
+      <article class="post">
+        <h3>把输赢写在纸上，反而没人较真了</h3>
+        <p>我们试过一种办法：每局结束把比分写在便签上贴到桌边，谁也不去算总分，只看当下一局。结果发现，同桌打扑克的紧张感消失了，大家更愿意尝试新配合。和校花打扑克这件事，一旦不盯着输赢，反而能看见更多细节。</p>
+        <div class="post-actions">
+          <button class="act like" type="button" data-count="88"><span aria-hidden="true">♥</span> 喜欢 <b>88</b></button>
+          <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+          <button class="act cmt" type="button" aria-expanded="false">评论 · 1</button>
+          <button class="act share" type="button">分享</button>
+          <button class="act copy" type="button">复制链接</button>
+        </div>
+        <div class="comment-box">
+          <p><strong>许同学：</strong>便签计分法我们社团也在用，气氛确实更松弛。</p>
+        </div>
+      </article>
+
+      <div class="author-row">
+        <div class="avatar" aria-hidden="true">牌</div>
+        <div class="info">
+          <b>校园牌局俱乐部 · 编辑部</b>
+          <span>持续记录校园里的小牌局，欢迎投稿你的牌桌故事。</span>
+        </div>
+        <button class="btn btn-ghost" type="button" id="authorBtn">作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问答：关于和校花打扑克的那些疑问</h2>
+        <p>把大家问得最多的问题整理在这里，答案尽量简短实用。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全不会打牌，会被嫌弃吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。校园牌局默认以气氛为先，新手可以主动说一句“我第一次打，麻烦带带我”，多数人会立刻放慢节奏。和校花打扑克的乐趣在于参与，而不是水平。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一局多长时间比较合适？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>课间用三分钟闪电局，晚饭后可以打八到十二分钟的完整局。提前说好局数，比如“打三局就收”，能让每个人心里有数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">四个人一定要两两组队吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不强制。三人可以轮流出牌，五人也有人数玩法。同桌打扑克时最重要的是规则一致，人数一变就重新确认一次计分方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">牌桌上聊什么不会冷场？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>聊聊刚才那手牌为什么那样出，或者分享一个最近的生活小事。避免一直追问成绩、评优这类压力话题，牌桌就会一直松快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">输了很多局心情不好怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先做一局“明牌教学局”，让节奏慢下来；或者干脆换座位、换搭档。和校花打扑克不需要硬撑，主动调整是成熟的表现。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="join-title">加入牌桌：说说你想和谁打一局</h2>
+        <p>如果你也有关于和校花打扑克的经验、建议或者想尝试的玩法，可以留言告诉我们。编辑部会定期整理，把好的提议补充进玩法列表。</p>
+      </div>
+      <form class="form-grid" id="joinForm" novalidate>
+        <div>
+          <label for="name">你的称呼</label>
+          <input type="text" id="name" name="name" placeholder="例如：三号桌的小林" required>
+        </div>
+        <div>
+          <label for="contact">联系方式（选填）</label>
+          <input type="email" id="contact" name="contact" placeholder="方便回信的邮箱">
+        </div>
+        <div class="full">
+          <label for="topic">想聊的话题</label>
+          <select id="topic">
+            <option>我的牌桌故事</option>
+            <option>推荐一个玩法</option>
+            <option>想报名线下牌局</option>
+            <option>牌局礼仪建议</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="msg">留言内容</label>
+          <textarea id="msg" name="msg" placeholder="写写你和校花打扑克、同桌打扑克时印象最深的一幕……" required></textarea>
+        </div>
+        <div class="full">
+          <button class="btn btn-accent" type="submit">提交留言</button>
+          <p class="form-note">提交后会得到一条前端提示，不会真实发送任何数据。</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>和校花打扑克</h3>
+        <p style="font-size:.92rem;">校园扑克牌局的趣味玩法指南，记录同桌打扑克的默契、礼仪与好时光。愿每一局都轻松收场。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#intro">牌局入门</a></li>
+          <li><a href="#plays">趣味玩法</a></li>
+          <li><a href="#etiquette">桌上礼仪</a></li>
+          <li><a href="#notes">同学手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#plays">校园扑克牌局</a></li>
+          <li><a href="#plays">同桌打扑克</a></li>
+          <li><a href="#intro">牌局趣味玩法</a></li>
+          <li><a href="#faq">新手打牌问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li>校园牌局俱乐部</li>
+          <li>更新于 2026 年 12 月 3 日</li>
+          <li><a href="#join">投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 校园牌局俱乐部 · 内容为活动记录与经验分享</span>
+      <span>和校花打扑克 · 把一局牌打成一段好时光</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="modal-close" type="button" id="authorClose" aria-label="关闭">×</button>
+    <h3 id="authorTitle">关于编辑部</h3>
+    <p>校园牌局俱乐部成立于 2021 年秋季，由几所高校的棋牌社同学共同维护。我们做三件事：整理适合校园场景的扑克玩法、记录真实的牌桌故事、帮助新同学融入轻松的牌局氛围。</p>
+    <p>所有玩法都经过多次实测，强调低门槛、短时长、讲配合。如果你有不同意见或者更好的提议，欢迎在“加入牌桌”板块留言。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var navmenu = document.getElementById('navmenu');
+  burger.addEventListener('click', function(){
+    var open = navmenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '×' : '☰';
+  });
+  navmenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navmenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  /* 玩法筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#playGrid .article-card');
+  var searchInput = document.getElementById('playSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var tags = c.getAttribute('data-tags') || '';
+      var text = c.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchQ = !q || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      c.hidden = !show;
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(x){ x.classList.toggle('active', x.getAttribute('data-filter') === 'all'); });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞 / 收藏 / 评论 / 分享 / 复制 */
+  document.querySelectorAll('.post').forEach(function(post){
+    var likeBtn = post.querySelector('.like');
+    var saveBtn = post.querySelector('.save');
+    var cmtBtn = post.querySelector('.cmt');
+    var shareBtn = post.querySelector('.share');
+    var copyBtn = post.querySelector('.copy');
+    var commentBox = post.querySelector('.comment-box');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        var on = likeBtn.classList.toggle('on');
+        var b = likeBtn.querySelector('b');
+        b.textContent = on ? base + 1 : base;
+        showToast(on ? '已点赞，谢谢你的喜欢' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.classList.toggle('on');
+        saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        saveBtn.querySelector('.save-label').textContent = on ? '已收藏' : '收藏';
+        showToast(on ? '已收藏这篇手记' : '已取消收藏');
+      });
+    }
+    if(cmtBtn && commentBox){
+      cmtBtn.addEventListener('click', function(){
+        var open = commentBox.classList.toggle('open');
+        cmtBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        cmtBtn.textContent = open ? '收起评论' : '评论 · ' + commentBox.querySelectorAll('p').length;
+      });
+    }
+    if(shareBtn){
+      shareBtn.addEventListener('click', function(){
+        if(navigator.share){
+          navigator.share({title: document.title, url: location.href}).catch(function(){});
+        } else {
+          showToast('可复制页面链接分享给同学');
+        }
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var url = location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('链接已复制');
+          }).catch(function(){
+            showToast('复制失败，请手动复制地址栏');
+          });
+        } else {
+          showToast('链接：' + url);
+        }
+      });
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('authorModal');
+  var authorBtn = document.getElementById('authorBtn');
+  var authorClose = document.getElementById('authorClose');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    authorClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+    authorBtn.focus();
+  }
+  authorBtn.addEventListener('click', openModal);
+  authorClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 投稿表单 */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var msg = document.getElementById('msg').value.trim();
+    if(!name || !msg){
+      showToast('请填写称呼和留言内容');
+      return;
+    }
+    showToast('留言已收到，谢谢你分享牌桌故事');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
